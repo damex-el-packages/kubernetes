@@ -1,2 +1,2 @@
-%global kubernetes_version 1.34.9
+%global kubernetes_version 1.34.13
 %include SPECS/kubernetes.common.spec
