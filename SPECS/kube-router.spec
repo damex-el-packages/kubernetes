@@ -1,7 +1,7 @@
 %define debug_package %{nil}
 
 Name: kube-router
-Version: 2.11.1
+Version: 2.11.2
 Release: 1%{?dist}
 Summary: a turnkey solution for Kubernetes networking
 License: Apache-2.0
