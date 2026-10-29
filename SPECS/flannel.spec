@@ -1,7 +1,7 @@
 %define debug_package %{nil}
 
 Name: flannel
-Version: 0.28.1
+Version: 0.28.10
 Release: 1%{?dist}
 Summary: simple and easy way to configure a layer 3 network fabric designed for Kubernetes
 License: Apache-2.0
