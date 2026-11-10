@@ -2,7 +2,7 @@
 %define cni_bindir /opt/cni/bin
 
 Name: cni-plugins
-Version: 1.9.1
+Version: 1.10.0
 Release: 1%{?dist}
 Summary: CNI network plugins
 License: Apache-2.0
