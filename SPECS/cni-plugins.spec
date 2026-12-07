@@ -1,3 +1,5 @@
+%define autochangelog * %(date -u +"%%a %%b %%d %%Y") Roman Kuzmitskii <el-packages@damex.org> - %{version}-%{release}\
+- History: https://github.com/damex-el-packages/kubernetes/commits/production
 %define debug_package %{nil}
 %define cni_bindir /opt/cni/bin
 
@@ -119,5 +121,4 @@ go mod download
 %{cni_bindir}/vrf
 
 %changelog
-* %(date -u +"%%a %%b %%d %%Y") Roman Kuzmitskii <el-packages@damex.org> - %{version}-%{release}
-- History: https://github.com/damex-el-packages/kubernetes/commits/production
+%autochangelog

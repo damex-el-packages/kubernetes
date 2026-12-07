@@ -1,3 +1,5 @@
+%define autochangelog * %(date -u +"%%a %%b %%d %%Y") Roman Kuzmitskii <el-packages@damex.org> - %{version}-%{release}\
+- History: https://github.com/damex-el-packages/kubernetes/commits/production
 %define debug_package %{nil}
 
 Name: kube-router
@@ -71,5 +73,4 @@ EOF
 %config(noreplace) %{_sysconfdir}/default/kube-router
 
 %changelog
-* %(date -u +"%%a %%b %%d %%Y") Roman Kuzmitskii <el-packages@damex.org> - %{version}-%{release}
-- History: https://github.com/damex-el-packages/kubernetes/commits/production
+%autochangelog

@@ -1,3 +1,5 @@
+%define autochangelog * %(date -u +"%%a %%b %%d %%Y") Roman Kuzmitskii <el-packages@damex.org> - %{version}-%{release}\
+- History: https://github.com/damex-el-packages/kubernetes/commits/production
 %define debug_package %{nil}
 
 Name: flannel
@@ -30,5 +32,4 @@ go mod download
 %{_bindir}/flanneld
 
 %changelog
-* %(date -u +"%%a %%b %%d %%Y") Roman Kuzmitskii <el-packages@damex.org> - %{version}-%{release}
-- History: https://github.com/damex-el-packages/kubernetes/commits/production
+%autochangelog
