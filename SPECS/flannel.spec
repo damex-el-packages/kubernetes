@@ -27,7 +27,6 @@ go mod download
 %{__install} -m 755 flanneld %{buildroot}%{_bindir}/flanneld
 
 %files
-%defattr(-,root,root,-)
 %{_bindir}/flanneld
 
 %changelog

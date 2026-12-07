@@ -65,7 +65,6 @@ EOF
 %systemd_postun kube-router.service
 
 %files
-%defattr(-,root,root,-)
 %dir %{_sysconfdir}/kube-router
 %{_bindir}/kube-router
 %{_unitdir}/kube-router.service

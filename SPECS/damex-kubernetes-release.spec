@@ -27,7 +27,6 @@ gpgkey = https://yum-repositories.damex.org/kubernetes/kubernetes-2036-09-25.asc
 EOF
 
 %files
-%defattr(-,root,root,-)
 %config %{_sysconfdir}/yum.repos.d/damex-kubernetes.repo
 
 %changelog

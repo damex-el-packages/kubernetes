@@ -294,7 +294,6 @@ EOF
 %systemd_postun kubelet.service
 
 %files -n kube-apiserver
-%defattr(-,root,root,-)
 %{_sysusersdir}/kube-apiserver.conf
 %dir %attr(755, kubernetes, kubernetes)%{_sharedstatedir}/kubernetes
 %config(noreplace) %{_sysconfdir}/default/kube-apiserver
@@ -302,7 +301,6 @@ EOF
 %{_bindir}/kube-apiserver
 
 %files -n kube-controller-manager
-%defattr(-,root,root,-)
 %{_sysusersdir}/kube-controller-manager.conf
 %dir %attr(755, kubernetes, kubernetes)%{_sharedstatedir}/kubernetes
 %config(noreplace) %{_sysconfdir}/default/kube-controller-manager
@@ -310,7 +308,6 @@ EOF
 %{_bindir}/kube-controller-manager
 
 %files -n kube-proxy
-%defattr(-,root,root,-)
 %{_sysusersdir}/kube-proxy.conf
 %dir %attr(755, kubernetes, kubernetes)%{_sharedstatedir}/kubernetes
 %config(noreplace) %{_sysconfdir}/default/kube-proxy
@@ -320,7 +317,6 @@ EOF
 %{_bindir}/kube-proxy
 
 %files -n kube-scheduler
-%defattr(-,root,root,-)
 %{_sysusersdir}/kube-scheduler.conf
 %dir %attr(755, kubernetes, kubernetes)%{_sharedstatedir}/kubernetes
 %config(noreplace) %{_sysconfdir}/default/kube-scheduler
@@ -328,7 +324,6 @@ EOF
 %{_bindir}/kube-scheduler
 
 %files -n kubelet
-%defattr(-,root,root,-)
 %{_sysusersdir}/kubelet.conf
 %dir %attr(755, kubernetes, kubernetes)%{_sharedstatedir}/kubernetes
 %config(noreplace) %{_sysconfdir}/default/kubelet
@@ -338,11 +333,9 @@ EOF
 %{_bindir}/kubelet
 
 %files -n kubectl
-%defattr(-,root,root,-)
 %{_bindir}/kubectl
 
 %files -n kubectl-convert
-%defattr(-,root,root,-)
 %{_bindir}/kubectl-convert
 
 %changelog

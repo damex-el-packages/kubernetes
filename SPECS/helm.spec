@@ -27,7 +27,6 @@ go mod download
 %{__install} -m 755 helm %{buildroot}%{_bindir}/helm
 
 %files
-%defattr(-,root,root,-)
 %{_bindir}/helm
 
 %changelog

@@ -120,7 +120,6 @@ EOF
 %systemd_postun etcd.service
 
 %files
-%defattr(-,root,root,-)
 %{_bindir}/etcd
 %dir %{_sysconfdir}/etcd
 %config(noreplace) %{_sysconfdir}/etcd/etcd.yml
@@ -130,27 +129,21 @@ EOF
 %dir %attr(755, etcd, etcd)%{_sharedstatedir}/etcd
 
 %files -n etcd-etcdctl
-%defattr(-,root,root,-)
 %{_bindir}/etcdctl
 
 %files -n etcd-etcdutl
-%defattr(-,root,root,-)
 %{_bindir}/etcdutl
 
 %files -n etcd-benchmark
-%defattr(-,root,root,-)
 %{_bindir}/benchmark
 
 %files -n etcd-dump-db
-%defattr(-,root,root,-)
 %{_bindir}/etcd-dump-db
 
 %files -n etcd-dump-logs
-%defattr(-,root,root,-)
 %{_bindir}/etcd-dump-logs
 
 %files -n etcd-dump-metrics
-%defattr(-,root,root,-)
 %{_bindir}/etcd-dump-metrics
 
 %changelog

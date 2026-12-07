@@ -92,7 +92,6 @@ go mod download
 %files
 
 %files -n cni-plugins-main
-%defattr(-,root,root,-)
 %dir %{cni_bindir}
 %{cni_bindir}/bridge
 %{cni_bindir}/dummy
@@ -105,14 +104,12 @@ go mod download
 %{cni_bindir}/vlan
 
 %files -n cni-plugins-ipam
-%defattr(-,root,root,-)
 %dir %{cni_bindir}
 %{cni_bindir}/dhcp
 %{cni_bindir}/host-local
 %{cni_bindir}/static
 
 %files -n cni-plugins-meta
-%defattr(-,root,root,-)
 %dir %{cni_bindir}
 %{cni_bindir}/bandwidth
 %{cni_bindir}/firewall
