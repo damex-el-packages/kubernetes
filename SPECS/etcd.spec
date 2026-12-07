@@ -1,7 +1,7 @@
 %define debug_package %{nil}
 
 Name: etcd
-Version: 3.6.16
+Version: 3.6.17
 Release: 1%{?dist}
 Summary: distributed key-value store
 License: Apache-2.0
