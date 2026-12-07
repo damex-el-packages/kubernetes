@@ -7,7 +7,7 @@ Summary: open-source container orchestration system
 License: Apache-2.0
 URL: https://kubernetes.io
 Source: https://github.com/kubernetes/kubernetes/archive/refs/tags/v%{version}.tar.gz#/%{name}-%{version}.tar.gz
-BuildRequires: golang >= 1.26.0, golang < 1.27.0
+BuildRequires: golang >= 1.27.0, golang < 1.28.0
 BuildRequires: go-rpm-macros
 
 %package -n kube-apiserver
