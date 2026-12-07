@@ -1,7 +1,7 @@
 %define debug_package %{nil}
 
 Name: helm
-Version: 3.22.1
+Version: 3.22.2
 Release: 1%{?dist}
 Summary: The package manager for Kubernetes
 License: Apache-2.0
